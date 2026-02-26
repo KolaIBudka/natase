@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\viewmodels\\scheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\viewmodels\\scheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\utils\\networkutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\utils\\networkutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\utils\\dateutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\utils\\dateutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\converters\\notnulltoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\converters\\notnulltoboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\converters\\boolconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\converters\\boolconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\models\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\models\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\models\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\models\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|c:\\users\\maibenben\\desktop\\scheduleproject\\mobile\\collegeschedulemobile\\collegeschedulemobile\\models\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9800D1-5F39-4BAC-89DA-D424964C5407}|CollegeScheduleMobile\\CollegeScheduleMobile.csproj|solutionrelative:collegeschedulemobile\\models\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 171,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MauiProgram.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:30:33.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\AppShell.xaml.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:30:27.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\AppShell.xaml",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\AppShell.xaml",
+              "RelativeToolTip": "CollegeScheduleMobile\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T00:30:24.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:30:02.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NetworkUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Utils\\NetworkUtils.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Utils\\NetworkUtils.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Utils\\NetworkUtils.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Utils\\NetworkUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:29:56.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DateUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Utils\\DateUtils.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Utils\\DateUtils.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Utils\\DateUtils.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Utils\\DateUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:29:50.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotNullToBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Converters\\NotNullToBoolConverter.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Converters\\NotNullToBoolConverter.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Converters\\NotNullToBoolConverter.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Converters\\NotNullToBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:29:24.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MainPage.xaml.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:22:20.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BoolConverters.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Converters\\BoolConverters.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Converters\\BoolConverters.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Converters\\BoolConverters.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Converters\\BoolConverters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:29:17.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\App.xaml",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\App.xaml",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\App.xaml",
+              "RelativeToolTip": "CollegeScheduleMobile\\App.xaml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T00:29:01.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\App.xaml.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:27:54.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScheduleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\ViewModels\\ScheduleViewModel.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\ViewModels\\ScheduleViewModel.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\ViewModels\\ScheduleViewModel.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\ViewModels\\ScheduleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:27:14.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ScheduleByDateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\ScheduleByDateDto.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Models\\ScheduleByDateDto.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\ScheduleByDateDto.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Models\\ScheduleByDateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:26:49.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScheduleService.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Services\\ScheduleService.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Services\\ScheduleService.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Services\\ScheduleService.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Services\\ScheduleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:26:05.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LessonPartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonPartDto.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Models\\LessonPartDto.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonPartDto.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Models\\LessonPartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:26:46.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LessonGroupPart.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonGroupPart.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Models\\LessonGroupPart.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonGroupPart.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Models\\LessonGroupPart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:26:43.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LessonDto.cs",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonDto.cs",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\Models\\LessonDto.cs",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\Models\\LessonDto.cs",
+              "RelativeToolTip": "CollegeScheduleMobile\\Models\\LessonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T00:26:34.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CollegeScheduleMobile\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Maibenben\\Desktop\\ScheduleProject\\Mobile\\CollegeScheduleMobile\\CollegeScheduleMobile\\MainPage.xaml",
+              "RelativeToolTip": "CollegeScheduleMobile\\MainPage.xaml",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAmwM4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T00:22:07.74Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 105,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

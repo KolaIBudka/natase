@@ -1,0 +1,17 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:CollegeScheduleMobile.Converters"
+             x:Class="CollegeScheduleMobile.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Конвертеры -->
+            <converters:InverseBoolConverter x:Key="InverseBoolConverter" />
+            <converters:StringIsNotNullOrEmptyConverter x:Key="StringIsNotNullOrEmptyConverter" />
+            <converters:CountToBoolConverter x:Key="CountToBoolConverter" />
+            <converters:NotNullToBoolConverter x:Key="NotNullToBoolConverter" />
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

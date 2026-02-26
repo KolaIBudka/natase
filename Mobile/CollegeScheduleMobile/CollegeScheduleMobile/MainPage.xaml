@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:CollegeScheduleMobile.ViewModels"
+             xmlns:models="clr-namespace:CollegeScheduleMobile.Models"
+             xmlns:converters="clr-namespace:CollegeScheduleMobile.Converters"
+             x:Class="CollegeScheduleMobile.MainPage"
+             Title="Расписание">
+
+    <ContentPage.BindingContext>
+        <viewmodels:ScheduleViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid>
+        <!-- Индикатор загрузки -->
+        <ActivityIndicator IsVisible="{Binding IsLoading}"
+                          IsRunning="{Binding IsLoading}"
+                          HorizontalOptions="Center"
+                          VerticalOptions="Center"
+                          Color="#512BD4"
+                          HeightRequest="50"
+                          WidthRequest="50" />
+
+        <!-- Сообщение об ошибке -->
+        <Label Text="{Binding ErrorMessage}"
+               IsVisible="{Binding ErrorMessage, Converter={StaticResource StringIsNotNullOrEmptyConverter}}"
+               TextColor="Red"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               FontSize="16"
+               Margin="20" />
+
+        <!-- Основной контент -->
+        <CollectionView ItemsSource="{Binding Schedule}"
+                        IsVisible="{Binding IsLoading, Converter={StaticResource InverseBoolConverter}}"
+                        SelectionMode="None"
+                        Margin="10">
+
+            <CollectionView.Header>
+                <Grid>
+                    <Label Text="📅 Расписание занятий"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           VerticalOptions="Center" />
+
+                    <Button Text="🔄 Обновить"
+                            Command="{Binding LoadScheduleCommand}"
+                            HorizontalOptions="End"
+                            WidthRequest="120"
+                            CornerRadius="10"
+                            BackgroundColor="#512BD4"
+                            TextColor="White" />
+                </Grid>
+            </CollectionView.Header>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:ScheduleByDateDto">
+                    <Frame Padding="15"
+                           CornerRadius="15"
+                           HasShadow="True"
+                           BackgroundColor="#F5F5F5"
+                           Margin="0,0,0,15">
+                        <StackLayout Spacing="10">
+
+                            <!-- Заголовок дня -->
+                            <Label Text="{Binding LessonDate}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#512BD4" />
+
+                            <Label Text="{Binding Weekday}"
+                                   FontSize="16"
+                                   TextColor="#757575" />
+
+                            <!-- Разделитель -->
+                            <BoxView HeightRequest="1"
+                                     Color="#E0E0E0" />
+
+                            <!-- Список пар -->
+                            <StackLayout Spacing="12">
+                                <CollectionView ItemsSource="{Binding Lessons}"
+                                                SelectionMode="None">
+                                    <CollectionView.ItemTemplate>
+                                        <DataTemplate x:DataType="models:LessonDto">
+                                            <Frame Padding="12"
+                                                   CornerRadius="10"
+                                                   HasShadow="False"
+                                                   BackgroundColor="White"
+                                                   Margin="0,0,0,10">
+                                                <StackLayout Spacing="8">
+
+                                                    <!-- Заголовок пары -->
+                                                    <Grid>
+                                                        <Label Text="{Binding LessonNumber, StringFormat='{0} пара'}"
+                                                               FontSize="16"
+                                                               FontAttributes="Bold"
+                                                               TextColor="#512BD4" />
+
+                                                        <Label Text="{Binding Time}"
+                                                               FontSize="14"
+                                                               TextColor="#757575"
+                                                               HorizontalOptions="End" />
+                                                    </Grid>
+
+                                                    <!-- Подгруппы -->
+                                                    <StackLayout Spacing="8">
+
+                                                        <!-- FULL группа -->
+                                                        <Grid IsVisible="{Binding GroupParts[models:LessonGroupPart.FULL], Converter={StaticResource NotNullToBoolConverter}}"
+                                                              ColumnDefinitions="Auto,*"
+                                                              ColumnSpacing="10">
+                                                            <Label Text="Вся группа:"
+                                                                   FontSize="14"
+                                                                   FontAttributes="Bold"
+                                                                   TextColor="#FF6B6B"
+                                                                   Grid.Column="0" />
+
+                                                            <StackLayout Grid.Column="1" Spacing="2">
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.FULL].Subject}"
+                                                                       FontSize="14"
+                                                                       FontAttributes="Bold" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.FULL].Teacher, StringFormat='Преподаватель: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.FULL].Classroom, StringFormat='Аудитория: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.FULL].Building, StringFormat='Корпус: {0}'}"
+                                                                       FontSize="12" />
+                                                            </StackLayout>
+                                                        </Grid>
+
+                                                        <!-- SUB1 группа -->
+                                                        <Grid IsVisible="{Binding GroupParts[models:LessonGroupPart.SUB1], Converter={StaticResource NotNullToBoolConverter}}"
+                                                              ColumnDefinitions="Auto,*"
+                                                              ColumnSpacing="10">
+                                                            <Label Text="Подгруппа 1:"
+                                                                   FontSize="14"
+                                                                   FontAttributes="Bold"
+                                                                   TextColor="#FF6B6B"
+                                                                   Grid.Column="0" />
+
+                                                            <StackLayout Grid.Column="1" Spacing="2">
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB1].Subject}"
+                                                                       FontSize="14"
+                                                                       FontAttributes="Bold" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB1].Teacher, StringFormat='Преподаватель: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB1].Classroom, StringFormat='Аудитория: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB1].Building, StringFormat='Корпус: {0}'}"
+                                                                       FontSize="12" />
+                                                            </StackLayout>
+                                                        </Grid>
+
+                                                        <!-- SUB2 группа -->
+                                                        <Grid IsVisible="{Binding GroupParts[models:LessonGroupPart.SUB2], Converter={StaticResource NotNullToBoolConverter}}"
+                                                              ColumnDefinitions="Auto,*"
+                                                              ColumnSpacing="10">
+                                                            <Label Text="Подгруппа 2:"
+                                                                   FontSize="14"
+                                                                   FontAttributes="Bold"
+                                                                   TextColor="#FF6B6B"
+                                                                   Grid.Column="0" />
+
+                                                            <StackLayout Grid.Column="1" Spacing="2">
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB2].Subject}"
+                                                                       FontSize="14"
+                                                                       FontAttributes="Bold" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB2].Teacher, StringFormat='Преподаватель: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB2].Classroom, StringFormat='Аудитория: {0}'}"
+                                                                       FontSize="12" />
+
+                                                                <Label Text="{Binding GroupParts[models:LessonGroupPart.SUB2].Building, StringFormat='Корпус: {0}'}"
+                                                                       FontSize="12" />
+                                                            </StackLayout>
+                                                        </Grid>
+                                                    </StackLayout>
+                                                </StackLayout>
+                                            </Frame>
+                                        </DataTemplate>
+                                    </CollectionView.ItemTemplate>
+                                </CollectionView>
+
+                                <!-- Если пар нет -->
+                                <Label Text="Нет занятий"
+                                       IsVisible="{Binding Lessons.Count, Converter={StaticResource CountToBoolConverter}}"
+                                       FontSize="14"
+                                       FontAttributes="Italic"
+                                       TextColor="#9E9E9E"
+                                       HorizontalOptions="Center"
+                                       Margin="0,20,0,10" />
+                            </StackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>
